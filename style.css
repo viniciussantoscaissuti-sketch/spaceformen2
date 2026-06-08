@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+font-family: "Montserrat", sans-serif;
+
+}
+
+header{
+    background-color: #bbbbbb;
+    padding: 20px 0;
+      
+}
+
+.caixa{
+    width: 940px;
+    position: relative;
+    margin: 0 auto;
+
+}
+nav{
+    position: absolute;
+    top:126px;
+    right: 0px;
+}
+
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+
+nav a{
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: bold;
+    font-size: 22px;
+    text-decoration: none;
+
+
+}
+
+ nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+
+ }
+
+ .banner{
+    width: 100%;
+ }
+
+
+
+
+
+  .principal{
+   padding: 3em 0;
+   background-color: #fefefe;
+   width: 940px;
+   margin: 0 auto;
+
+ }
+
+ .titulo-principal{
+    text-align: center;/* centralizando o titulo da minha section principal*/
+
+    font-size: 2em; /* aumentamos o tamanho da fonte ulizando a medida em 
+    que significa padrão da fonte, ou seja 1em e igual 16px 2em e igual a 32px */
+   
+    margin:0 0 1em; /* colocamos um espaço interno tanto  para baixo de 1em ou seja 16px*/
+  clear: left;
+ }
+
+ .utensilios{
+    width: 150px;
+    float: left;
+    margin: 0 20px 20px 0;
+ }
+
+ .principal p{
+    margin: 0 0 1em;
+ }
+
+ .principal strong{
+    font-weight: bold;
+ }
+
+  .principal em{
+    font-style: italic;
+
+  }
+
+  .mapa{
+
+   padding: 3em 0;
+   background: linear-gradient(#fefefe, #888888);
+
+  }
+
+  .mapa p{
+   
+   margin: 0 0 2em;
+   text-align: center;
+  }
+
+  .mapa-conteudo{
+   width: 940px;
+   margin: 0 auto;
+  }
+
+  .beneficios{
+   padding: 3em 0;
+   background-color:#888888;
+  
+  }
+
+  .conteudo-beneficios{
+   width: 640px;
+   margin: 0 auto;
+
+  }
+
+  .lista-beneficios{
+   width: 40%;
+   display: inline-block;  
+   vertical-align: top;                                                   
+  }
+
+  .itens{
+   line-height: 1.5;
+  }
+
+  .itens:nth-child(1){
+   font-weight: bolder;
+  }
+
+  .itens::before{
+   content: "★";
+  }
+
+  .imagembeneficios{
+    width: 60%;
+    box-shadow: 10px  10px 5px #000000;
+    opacity: 1;
+    transition: 400ms;
+  }
+
+  .imagembeneficios:hover{
+
+    opacity: 0.3;
+  }
+  
+  .video{
+   width: 560px;
+   margin: 2em auto;
+  }
+
+ footer{
+    text-align: center;
+    background: url(./img/bg.jpg);
+    padding: 40px 0;
+    
+  
+}
+
+.copy{
+    color: #ffffff;
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .caixa, .principal, .mapa, .mapa-conteudo, .beneficios, .conteudo-beneficios, .video{
+        width: auto;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    nav{
+        position: static;
+    }
+
+    .lista-beneficios, .imagembeneficios{
+        width: 100%;
+    }
+    
+}
